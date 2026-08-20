@@ -1,6 +1,13 @@
 = MetaData.Schema.UId "2223907e-ca12-4231-9fe8-b85c103780d4"
 = MetaData.Schema.A2 "UsrByapp_FormPage"
 = MetaData.Schema.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
++ MetaData.Schema.B2 {
+  "UId": "8546ad47-240f-046d-60f1-6e6fb605047d",
+  "A2": "TagSelect_label",
+  "A3": "2223907e-ca12-4231-9fe8-b85c103780d4",
+  "A4": "2223907e-ca12-4231-9fe8-b85c103780d4",
+  "A5": "893fc6a5-c9a2-4c6a-a34b-5f5345b058eb"
+}
 = MetaData.Schema.B2.["fd9e5bd2-19ad-68b5-1356-fe7b39d36f28"].A4 "2223907e-ca12-4231-9fe8-b85c103780d4"
 = MetaData.Schema.B2.["a77180d7-a9d0-5c7d-a47b-74c0545a1774"].A4 "2223907e-ca12-4231-9fe8-b85c103780d4"
 = MetaData.Schema.B2.["a53e6c9a-741a-21de-9293-9d87d6014595"].A4 "2223907e-ca12-4231-9fe8-b85c103780d4"
@@ -29,6 +36,7 @@
 = MetaData.Schema.B2.["be578da5-5d7d-ab2f-1e20-3e60b2942dd8"].A4 "2223907e-ca12-4231-9fe8-b85c103780d4"
 = MetaData.Schema.B2.["bdd7993a-a255-b4d6-62d6-fe0785da6821"].A4 "2223907e-ca12-4231-9fe8-b85c103780d4"
 ~ MetaData.Schema.B2 [
+  "8546ad47-240f-046d-60f1-6e6fb605047d",
   "fd9e5bd2-19ad-68b5-1356-fe7b39d36f28",
   "a77180d7-a9d0-5c7d-a47b-74c0545a1774",
   "a53e6c9a-741a-21de-9293-9d87d6014595",

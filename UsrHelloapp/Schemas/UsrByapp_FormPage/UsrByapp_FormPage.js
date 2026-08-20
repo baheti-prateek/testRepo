@@ -2,6 +2,34 @@ define("UsrByapp_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 	return {
 		viewConfigDiff: /**SCHEMA_VIEW_CONFIG_DIFF*/[
 			{
+				"operation": "remove",
+				"name": "PageTitle"
+			},
+			{
+				"operation": "merge",
+				"name": "TagSelect",
+				"values": {
+					"tagInRecordSourceSchemaName": "TagInRecord",
+					"visible": true,
+					"label": "#ResourceString(TagSelect_label)#",
+					"labelPosition": "auto"
+				}
+			},
+			{
+				"operation": "merge",
+				"name": "Tabs",
+				"values": {
+					"styleType": "default",
+					"mode": "tab",
+					"bodyBackgroundColor": "primary-contrast-500",
+					"selectedTabTitleColor": "auto",
+					"tabTitleColor": "auto",
+					"underlineSelectedTabColor": "auto",
+					"headerBackgroundColor": "auto",
+					"allowToggleClose": true
+				}
+			},
+			{
 				"operation": "merge",
 				"name": "Feed",
 				"values": {
@@ -23,6 +51,23 @@ define("UsrByapp_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 						}
 					]
 				}
+			},
+			{
+				"operation": "insert",
+				"name": "Label_q07oliw",
+				"values": {
+					"type": "crt.Label",
+					"caption": "$HeaderCaption",
+					"labelType": "headline-1",
+					"labelThickness": "default",
+					"labelColor": "#0D2E4E",
+					"labelBackgroundColor": "transparent",
+					"labelTextAlign": "start",
+					"headingLevel": "h1"
+				},
+				"parentName": "TitleContainer",
+				"propertyName": "items",
+				"index": 1
 			},
 			{
 				"operation": "insert",
@@ -84,6 +129,16 @@ define("UsrByapp_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 							"path": "PDS.Usrprateek"
 						}
 					}
+				}
+			},
+			{
+				"operation": "merge",
+				"path": [
+					"attributes",
+					"HeaderCaption"
+				],
+				"values": {
+					"modelConfig": {}
 				}
 			},
 			{

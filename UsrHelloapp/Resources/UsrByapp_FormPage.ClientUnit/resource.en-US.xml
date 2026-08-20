@@ -3,6 +3,7 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="byapp form page" />
+			<Item Name="LocalizableStrings.TagSelect_label.Value" Value="hi" />
 		</Items>
 	</Group>
 </Resources>
