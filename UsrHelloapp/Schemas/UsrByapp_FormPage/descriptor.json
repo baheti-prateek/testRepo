@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2223907e-ca12-4231-9fe8-b85c103780d4",
+    "Name": "UsrByapp_FormPage",
+    "ModifiedOnUtc": "\/Date(1787145649000)\/",
+    "Parent": {
+      "UId": "3b2e117f-8c6b-4ca5-80a2-7ebb497cddf9",
+      "Name": "PageWithTabsFreedomTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "byapp form page",
+    "DependsOn": []
+  }
+}

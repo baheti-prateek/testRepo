@@ -1,0 +1,10 @@
+= MetaData.Schema.UId "ab0df90e-ae0d-4d16-9265-c0f5d0a86388"
+= MetaData.Schema.A2 "UsrByapp_MobileFormPage"
+= MetaData.Schema.A5 "d484d861-d8e5-4a3f-84ad-1d9256189431"
+~ MetaData.Schema.B2 ["429500a9-8589-445a-bfea-521979b8a0f7","d04c9289-9e59-467a-a3c0-c449b36d7cc5","f64470cb-feb1-4f84-b0cf-297b900db0ee","03988271-ed4c-4ea4-85e9-fb0ed29d7638"]
+= MetaData.Schema.B6 "a00051f4-cde3-4f3f-b08e-c5ad1a5c735a"
+= MetaData.Schema.HD1 "019c694a-1a3b-4812-b2e5-219b326061ae"
+= MetaData.Schema.HD6 "null"
+- MetaData.Schema.B7
+- MetaData.Schema.HD12
++ MetaData.Schema.B7 false

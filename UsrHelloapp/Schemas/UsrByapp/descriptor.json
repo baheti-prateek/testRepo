@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "67838554-673a-49b0-abe7-8ff01d6af5f9",
+    "Name": "UsrByapp",
+    "ModifiedOnUtc": "\/Date(1787145648000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "byapp",
+    "DependsOn": []
+  }
+}

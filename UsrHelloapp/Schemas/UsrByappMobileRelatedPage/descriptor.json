@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "b70a3325-33c9-4002-b98c-a7007ad7ad8d",
+    "Name": "UsrByappMobileRelatedPage",
+    "ModifiedOnUtc": "\/Date(1787145244000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "byapp (Mobile page settings)",
+    "DependsOn": []
+  }
+}

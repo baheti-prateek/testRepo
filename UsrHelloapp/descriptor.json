@@ -1,0 +1,17 @@
+﻿{
+  "Descriptor": {
+    "UId": "6de39d1f-3b33-4e18-86f9-dde3af7661d7",
+    "Name": "UsrHelloapp",
+    "Type": 1,
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/UsrHelloapp.csproj",
+    "DependsOn": [
+      {
+        "UId": "012e2e14-082b-ac2b-da5a-2fc87bad41d4",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtCore",
+        "Type": 1
+      }
+    ]
+  }
+}

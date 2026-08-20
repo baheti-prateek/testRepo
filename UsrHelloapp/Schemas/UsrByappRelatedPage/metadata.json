@@ -1,0 +1,28 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "a840cc8c-175b-46ba-9690-b1deb0624d29",
+      "A2": "UsrByappRelatedPage",
+      "A5": "6f71e54c-1960-40c9-94f6-073fd67699ab",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "5530927f-22ea-e7c9-4ccf-506d3a6c2ed2",
+      "B8": "0.0.0.0",
+      "AD1": "67838554-673a-49b0-abe7-8ff01d6af5f9",
+      "AD2": "EntitySchemaManager",
+      "AD3": "RelatedPage",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "Pages": [
+          {
+            "UId": "e6376a7e-cc55-4061-96cd-a79952372a87",
+            "PageSchemaUId": "2223907e-ca12-4231-9fe8-b85c103780d4",
+            "IsDefault": true
+          }
+        ]
+      }
+    }
+  }
+}

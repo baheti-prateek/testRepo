@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ab0df90e-ae0d-4d16-9265-c0f5d0a86388",
+    "Name": "UsrByapp_MobileFormPage",
+    "ModifiedOnUtc": "\/Date(1787145244000)\/",
+    "Parent": {
+      "UId": "019c694a-1a3b-4812-b2e5-219b326061ae",
+      "Name": "MobilePageWithTabsFreedomTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "byapp mobile form page",
+    "DependsOn": []
+  }
+}

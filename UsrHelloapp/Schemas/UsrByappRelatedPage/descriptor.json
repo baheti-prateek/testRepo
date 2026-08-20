@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "a840cc8c-175b-46ba-9690-b1deb0624d29",
+    "Name": "UsrByappRelatedPage",
+    "ModifiedOnUtc": "\/Date(1787145244000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "byapp (Page settings)",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,10 @@
+* 
+!UsrHelloapp/
+!UsrHelloapp/**
+!.gitignore
+
+.vs
+Release
+Debug
+obj
+[Bb]in

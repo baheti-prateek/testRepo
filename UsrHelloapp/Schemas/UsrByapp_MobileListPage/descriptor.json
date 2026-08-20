@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "50bd2ce7-2d2c-4126-802c-b108b02803d5",
+    "Name": "UsrByapp_MobileListPage",
+    "ModifiedOnUtc": "\/Date(1787145244000)\/",
+    "Parent": {
+      "UId": "011e7dda-a763-4535-9b9a-e09eddd047be",
+      "Name": "BaseMobileListTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "byapp mobile list page",
+    "DependsOn": []
+  }
+}

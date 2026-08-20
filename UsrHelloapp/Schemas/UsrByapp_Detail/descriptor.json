@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d3bba8c2-71df-4efe-9d3a-e6d3d77fbf77",
+    "Name": "UsrByapp_Detail",
+    "ModifiedOnUtc": "\/Date(1787145244000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "byapp detail",
+    "DependsOn": []
+  }
+}
